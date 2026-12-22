@@ -7,6 +7,17 @@
     <language>en</language>
     <atom:link href="https://gianlucabassani.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Article: Casually Hacking My Rental E-Bike</title>
+      <link>https://gianlucabassani.com/blog/voi/</link>
+      <guid isPermaLink="true">https://gianlucabassani.com/blog/voi/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>What started as a week in Copenhagen on rented e-bikes turned into a public bug bounty, a four-character ID on my own receipt, and a real e-bike reserved, flashed and unlocked from my home in Turin, 1,200 km away.</description>
+      <category>bug-bounty</category>
+      <category>android</category>
+      <category>api-security</category>
+      <category>mobility</category>
+    </item>
+    <item>
       <title>Box writeup: Unclaimed</title>
       <link>https://gianlucabassani.com/boxes/hackthebox/unclaimed/</link>
       <guid isPermaLink="true">https://gianlucabassani.com/boxes/hackthebox/unclaimed/</guid>

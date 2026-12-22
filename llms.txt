@@ -23,6 +23,7 @@ All articles are also available as Markdown at the URLs listed under "Markdown s
 
 ## Articles and writeups
 
+- [Article: Casually Hacking My Rental E-Bike](https://gianlucabassani.com/blog/voi/): What started as a week in Copenhagen on rented e-bikes turned into a public bug bounty, a four-character ID on my own receipt, and a real e-bike reserved, flashed and unlocked from my home in Turin, 1,200 km away.
 - [Box writeup: Unclaimed](https://gianlucabassani.com/boxes/hackthebox/unclaimed/): Leaked TracerBot's hidden support override through prompt injection, used it to run arbitrary SQL, impersonated a sysadmin SQL login to enable xp_cmdshell, decrypted a SQL Agent proxy credential by fixing the LEN()/DATALENGTH() truncation, and abused Backup Operators' SeBackupPrivilege over WinRM to read the Administrator root flag.
 - [Box writeup: DutyBound](https://gianlucabassani.com/boxes/hackthebox/dutybound/): Used a valid IATA BCBP to reach the AirSnacks audit logger, injected a stacked query through the airline-use field, abused the database role's COPY ... TO PROGRAM capability for postgres command execution, pivoted through X11 to dutyfree-kiosk, and turned a writable duty-rate CSV into root via a systemd eval.
 - [Box writeup: Stream](https://gianlucabassani.com/boxes/hackthebox/stream/): Recovered ClickHouse service credentials from an exposed Spring Boot heap dump, used an AIDX XXE to read files as svc-infra, pivoted through Kafka SASL and a bcrypt identity record to martin_cole, then leaked the ClickHouse default password from a Kopia-restored error log and abused a root DLQ timer that executes a ClickHouse user_files formatter to obtain root.
@@ -45,6 +46,7 @@ All articles are also available as Markdown at the URLs listed under "Markdown s
 
 ## Markdown sources
 
+- [Casually Hacking My Rental E-Bike](https://gianlucabassani.com/blog/voi.md)
 - [Unclaimed](https://gianlucabassani.com/writeups/unclaimed.md)
 - [DutyBound](https://gianlucabassani.com/writeups/dutybound.md)
 - [Stream](https://gianlucabassani.com/writeups/stream.md)
