@@ -24,7 +24,8 @@ Options: `HOST` (default `127.0.0.1`), `PORT` (default `8799`).
 
 | File | What it is |
 |---|---|
-| `index.html`, `style.css`, `app.js` | the page (Leaflet 1.9.4 from unpkg; no build step) |
+| `index.html`, `style.css`, `app.js` | the page (no build step) |
+| `vendor/leaflet.*`, `vendor/images/` | Leaflet 1.9.4, self-hosted so the site's CSP does not block it |
 | `fleet.json` | recorded replay dataset (`times` + `tracks` with `[lat, lng, battery, groupSize]` per snapshot) |
 | `zones.json` | 64 zone/no-parking features with the rule properties returned by `/v1/rides/zones/12/areas` |
 | `fleet_map.py` | local static server + `/api/...` pass-through proxy (Python stdlib only) |

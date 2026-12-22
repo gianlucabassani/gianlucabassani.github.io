@@ -472,7 +472,8 @@ async function connect() {
     startAuto();
     const hash = decodeURIComponent(location.hash.slice(1)); if (hash) { const hit = findByQuery(hash); if (hit) choose(hit, true); }
   } catch (err) {
-    setStatus('Could not load: ' + err.message, true);
+    const hint = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) ? '' : ' — run fleet_map.py locally and open http://localhost:8799';
+    setStatus('Could not load: ' + err.message + hint, true);
     $('help').open = true;
   } finally { $('connect').disabled = false; }
 }

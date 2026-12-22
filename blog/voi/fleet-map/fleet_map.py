@@ -31,6 +31,13 @@ STATIC = {
     "/zones.json": ("zones.json", "application/json"),
     "/fleet_map.py": ("fleet_map.py", "text/plain; charset=utf-8"),
     "/README.md": ("README.md", "text/plain; charset=utf-8"),
+    "/vendor/leaflet.js": ("vendor/leaflet.js", "application/javascript; charset=utf-8"),
+    "/vendor/leaflet.css": ("vendor/leaflet.css", "text/css; charset=utf-8"),
+    "/vendor/images/layers.png": ("vendor/images/layers.png", "image/png"),
+    "/vendor/images/layers-2x.png": ("vendor/images/layers-2x.png", "image/png"),
+    "/vendor/images/marker-icon.png": ("vendor/images/marker-icon.png", "image/png"),
+    "/vendor/images/marker-icon-2x.png": ("vendor/images/marker-icon-2x.png", "image/png"),
+    "/vendor/images/marker-shadow.png": ("vendor/images/marker-shadow.png", "image/png"),
 }
 
 

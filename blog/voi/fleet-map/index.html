@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The whole city on a map</title>
 <meta name="description" content="A recorded and live map of a shared e-bike fleet in Copenhagen. Recorded replay plus optional live mode with your own session token.">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="style.css">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="vendor/leaflet.js"></script>
 </head>
 <body>
 <main id="stage">
@@ -36,7 +36,7 @@
     <p id="connStatus" role="status">Recorded replay &middot; no token needed</p>
     <details id="help">
       <summary>Using your own token</summary>
-      <p class="fine">Voi's API sends no CORS headers to this domain, so a browser on GitHub Pages cannot call it directly. Download the bundled <a href="fleet_map.py" download><code>fleet_map.py</code></a> and run it locally (<code>python3 fleet_map.py</code>), then use this page: it will try the local helper at <code>localhost:8799</code> automatically (or open <code>http://localhost:8799</code> directly). The local helper only forwards your token to <code>api.voiapp.io</code> for that request; it never stores or logs it.</p>
+      <p class="fine">Voi's API sends no CORS headers to this domain and this site's CSP blocks external connections, so the published page cannot call Voi directly. Download the bundled <a href="fleet_map.py" download><code>fleet_map.py</code></a> and run it locally (<code>python3 fleet_map.py</code>), then use this page: it will try the local helper at <code>localhost:8799</code> automatically (or open <code>http://localhost:8799</code> directly). The local helper only forwards your token to <code>api.voiapp.io</code> for that request; it never stores or logs it.</p>
     </details>
   </section>
   <section id="overview">
