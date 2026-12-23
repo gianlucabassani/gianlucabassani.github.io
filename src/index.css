@@ -684,7 +684,10 @@
 .reader-toc nav a { min-height: 44px; display: flex; align-items: center; padding: 0.5rem; font-size: 0.875rem; color: hsl(var(--foreground) / 0.85); border-radius: 0.5rem; overflow-wrap: anywhere; }
 .reader-toc nav a:hover { background: hsl(var(--muted)); }
 .reader-toc nav .reader-toc-subsection { padding-left: 1.25rem; }
-.reader-image { display: block; max-width: 100%; margin-block: 1.5rem; text-align: left; cursor: zoom-in; }
+.reader-image { display: block; max-width: 100%; margin: 1.5rem auto; text-align: left; cursor: zoom-in; }
+.reader-image-phone { max-width: min(100%, 260px); }
+.reader-image-row { display: flex; justify-content: center; align-items: flex-start; gap: 1rem; margin-block: 1.5rem; }
+.reader-image-row .reader-image { flex: 0 1 auto; min-width: 0; margin: 0; }
 .reader-image img { display: block; margin: 0; max-width: 100%; height: auto; border-radius: 0.5rem; }
 .reader-image span { display: block; font-size: 0.75rem; color: hsl(var(--muted-foreground)); margin-top: 0.5rem; }
 .reader-table { max-width: 100%; overflow-x: auto; margin-block: 1.5rem; }

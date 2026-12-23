@@ -1,5 +1,34 @@
 [
   {
+    "id": "voi",
+    "title": "Casually Hacking My Rental E-Bike",
+    "tags": [
+      "bug-bounty",
+      "android",
+      "api-security",
+      "mobility"
+    ],
+    "date": "2026-12-22",
+    "summary": "What started as a week in Copenhagen on rented e-bikes turned into a public bug bounty, a four-character ID on my own receipt, and a real e-bike reserved, flashed and unlocked from my home in Turin, 1,200 km away.",
+    "contentPath": "voi.md",
+    "previewImage": "/assets/previews/blog-voi.png",
+    "coverImage": "/assets/covers/voi-title.webp",
+    "coverAlt": "Orange voxel rental e-bike on a Copenhagen quay at night with a glowing unlocked padlock",
+    "coverArt": "/assets/covers/voi-art.jpg",
+    "relatedLinks": [
+      {
+        "label": "voi-fleet-map",
+        "href": "https://github.com/gianlucabassani/voi-fleet-map",
+        "description": "Map page, recorded data and the local helper for own-token live mode."
+      },
+      {
+        "label": "Explore the fleet map",
+        "href": "https://gianlucabassani.com/voi-fleet-map/",
+        "description": "Recorded replay with Copenhagen's zone rules."
+      }
+    ]
+  },
+  {
     "id": "dungeonsrev",
     "title": "Casually Hacking Minecraft Dungeons",
     "tags": [
@@ -11,12 +40,17 @@
     "summary": "Speedrun in getting suspended on github by accidentally creating a Minecraft Dungeons mod for editing your character files. (I just wanted to play on linux without losing my progress)",
     "contentPath": "dungeonsrev.md",
     "previewImage": "/assets/previews/blog-dungeonsrev.png",
-    "coverImage": "/assets/covers/dungeonsrev.webp",
+    "coverImage": "/assets/covers/dungeonsrev-title.webp",
     "relatedLinks": [
       {
         "label": "Minecraft Dungeons character mod",
         "href": "https://gitlab.com/prime-cybersec/mcdungeons-charactermod",
         "description": "Source code and setup guides for Windows and Linux."
+      },
+      {
+        "label": "Minecraft Dungeons character mod (GitHub)",
+        "href": "https://github.com/gianlucabassani/McDungeons_CharacterMod",
+        "description": "GitHub copy of the character mod and setup guides."
       }
     ]
   }

@@ -34,6 +34,29 @@ function headingLinks() {
   };
 }
 
+function imageRows() {
+  return (tree: Root) => {
+    const visit = (node: Root | RootContent) => {
+      if (!('children' in node)) return;
+      if (node.type === 'element' && node.tagName === 'p') {
+        const nonWhitespace = node.children.filter(child => child.type !== 'text' || child.value.trim());
+        if (nonWhitespace.length > 1 && nonWhitespace.every(child => child.type === 'element' && child.tagName === 'img')) {
+          node.properties.className = ['reader-image-row'];
+          node.children = nonWhitespace;
+          return;
+        }
+      }
+      node.children.forEach(visit);
+    };
+    visit(tree);
+  };
+}
+
+function isPhoneImage(src?: string) {
+  const size = imageSizes[src as keyof typeof imageSizes];
+  return !!(size && size.height > size.width * 1.7);
+}
+
 function CodeBlock({ children }: { children?: ReactNode }) {
   const [status, setStatus] = useState('');
   const timer = useRef<ReturnType<typeof setTimeout>>();
@@ -91,9 +114,9 @@ export default function ArticleContent({content, title = '', theme = 'purple'}: 
   return (
     <>
       <div className={`prose prose-invert prose-${theme} reader-prose`}>
-        <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeHighlight, headingLinks]} components={{
+        <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeHighlight, headingLinks, imageRows]} components={{
           pre: ({children}) => <CodeBlock>{children}</CodeBlock>,
-          img: ({src, alt}) => <button type="button" className="reader-image" aria-label={`Enlarge image: ${alt || 'article screenshot'}`} onClick={() => src && setImage({src, alt:alt || 'Article screenshot'})}>
+          img: ({src, alt}) => <button type="button" className={`reader-image${isPhoneImage(src) ? ' reader-image-phone' : ''}`} aria-label={`Enlarge image: ${alt || 'article screenshot'}`} onClick={() => src && setImage({src, alt:alt || 'Article screenshot'})}>
             <img src={src} alt={alt || ''} {...imageSizes[src as keyof typeof imageSizes]} loading="lazy" decoding="async" />
             <span>Tap to enlarge</span>
           </button>,
