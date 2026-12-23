@@ -213,6 +213,8 @@ Every square is a bike (or a group of them) and tells you what the server says a
 
 ![My fleet map with one e-bike selected: battery at 20%, position and movement on the right. Copenhagen, 14 October, 09:01](/assets/voi/fleet-map.jpg)
 
+[**Explore the fleet map →**](https://gianlucabassani.com/voi-fleet-map/) recorded replay of the four snapshots with Copenhagen's zone rules. The live mode needs your own Voi token and a local helper — Voi sends no CORS to this domain and the site CSP blocks external calls, so it doesn't run live from here. [Source on GitHub](https://github.com/gianlucabassani/voi-fleet-map).
+
 That's roughly **3,500 e-bikes** (the server rounds the size of the groups) on 1,900 spots in a single answer, each spot with its battery level. Ask again after a minute and you can see what changed: a few bikes appear, a few disappear, a couple shift by some metres. Copenhagen is the only city I have data for (the other zone I tried came back empty), but I'd be surprised if it were the only city working like this.
 
 What I can't say is that this follows *people*. There are no names, no accounts and no rider IDs in there, and I only took four snapshots in five minutes, where practically every bike was parked. But leave something like this running for weeks and you'd know how many bikes Voi has, where they pile up, which ones are running flat and when they get moved. If I were a competitor, I'd call that a very generous API.

@@ -1,0 +1,1 @@
+import{j as o}from"./index-Dzs8dbfH.js";import r from"./WriteupArchiveView-XOopLus8.js";import"./button-BpondR4K.js";import"./PageBackground-C65DXAOy.js";import"./Index-Dhmeax-4.js";import"./skillGroups-B49yJvU1.js";const x=()=>o.jsx(r,{kind:"boxes"});export{x as default};
